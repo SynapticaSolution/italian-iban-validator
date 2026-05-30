@@ -158,13 +158,13 @@ for iban in ibans:
 
 ## Related Resources
 
-- [What is a SEPA payment batch?](https://synaptica-solution.com/knowledge/distinta-pagamenti-automatica/) — Guide to automated payment batches
-- [How to import payment files in Italian banks](https://synaptica-solution.com/knowledge/come-importare-distinta-bonifico-in-banca/) — Bank-specific instructions
-- [How to automate business payments](https://synaptica-solution.com/knowledge/come-automatizzare-bonifici-aziendali/) — End-to-end automation guide
-- [SEPA Manager](https://synaptica-solution.com/sepa-manager/) — Automate SEPA payments with built-in IBAN validation
-- [sepa-xml-validator](https://github.com/SynapticaSolution/sepa-xml-validator) — Validate complete SEPA XML files
-- [Common errors in manual bank transfers](https://synaptica-solution.com/knowledge/errori-comuni-bonifici-manuali/) — Why IBAN validation matters
-- [Best SEPA payment software 2026](https://synaptica-solution.com/knowledge/migliori-software-bonifici-sepa/) — Comparison guide
+Maintained by **[Synaptica Solution](https://synaptica-solution.com)**, Italian software studio for SME automation.
+
+| If you need… | See… |
+|---|---|
+| Automated payments from Italian accounting software | [SEPA Manager](https://synaptica-solution.com/sepa-manager/) |
+| Italian payment automation guide | [Distinta pagamenti automatica](https://synaptica-solution.com/knowledge/distinta-pagamenti-automatica/) |
+| All open source tools | [Open Source Hub](https://synaptica-solution.com/open-source/) |
 
 ## License
 
